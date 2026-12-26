@@ -1,14 +1,9 @@
-# Proof Points
+# What the release check catches
 
-Private-to-Public Release Gate demonstrates:
+I use fictional examples to explain work involving customer journeys, privacy, and measurement. The [lead and event example](https://github.com/silvermanjared-web/growth-architecture-os/blob/main/07-data-dictionaries/lead-and-event-checks.md) uses invented identifiers. Here’s how the release tool checks a proposed public copy.
 
-- a real Go implementation, not documentation-only governance;
-- explicit path exclusions and public overlays;
-- privacy scanning before release comparison;
-- Git-aware content, file-type, executable-bit, and symlink drift detection;
-- redacted privacy findings;
-- deterministic, non-mutating validation;
-- unit and security tests;
-- field validation against a real private canonical/public distribution boundary.
+The [Go implementation](internal/gate/gate.go) checks exclusions and approved replacements, scans for private content, and compares file contents, file types, executable flags, and symlinks. The comparison leaves both checkouts intact and redacts private findings.
 
-The original field reconciliation began with 56 path-level findings and reached a reviewed zero-drift state before enforcement was restored.
+The first field review reconciled 56 differences. It ended with zero differences under the reviewed policy. A new export still needs a fresh check of its source, exclusions, and intended audience.
+
+[Review the policy example](publication-policy.example.json) · [Run the tests](README.md)
