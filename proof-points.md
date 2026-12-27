@@ -6,4 +6,4 @@ The [Go implementation](internal/gate/gate.go) checks exclusions and approved re
 
 The first field review reconciled 56 differences. It ended with zero differences under the reviewed policy. A new export still needs a fresh check of its source, exclusions, and intended audience.
 
-[Review the policy example](publication-policy.example.json) · [Run the tests](README.md)
+[Review the policy example](publication-policy.example.json) · [Run the tests](README.md#verify-the-implementation)
