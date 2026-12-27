@@ -26,6 +26,6 @@ The tool builds the export in a temporary directory and leaves both checkouts al
 
 ## Verify the implementation
 
-Run `./scripts/smoke.sh` and `./scripts/validate.sh` with Go installed. Inspect [the comparison logic](internal/gate/gate.go) to see how the policy applies. The original consumer is archived.
+With Go installed, run `bash scripts/smoke.sh` and `./scripts/validate.sh`. Inspect [the comparison logic](internal/gate/gate.go) to see how the policy applies. The original consumer is archived.
 
 [What you can verify](proof-points.md) · [Growth Architecture OS](https://github.com/silvermanjared-web/growth-architecture-os) · [Jared Silverman](https://github.com/silvermanjared-web) · [Repository relationships](FEDERATION.md) · [Security](SECURITY.md) · [Usage terms](USAGE.md)
